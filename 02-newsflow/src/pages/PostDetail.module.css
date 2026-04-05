@@ -1,0 +1,70 @@
+.page { max-width: 720px; margin: 0 auto; padding: 40px 16px; }
+
+.back {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 0.95rem;
+  margin-bottom: 28px;
+  display: block;
+  font-family: sans-serif;
+}
+
+.article {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 40px;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #888;
+  font-family: sans-serif;
+  margin-bottom: 16px;
+}
+
+.authorLink { color: #e74c3c; font-weight: 600; }
+
+.title {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  line-height: 1.4;
+  margin-bottom: 24px;
+  text-transform: capitalize;
+}
+
+.body {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.comments h2 {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.comment {
+  background: white;
+  padding: 20px 24px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  font-family: sans-serif;
+}
+
+.commentHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.commentHeader strong { color: #2c3e50; }
+.commentHeader span { color: #888; }
+.comment p { color: #666; font-size: 0.9rem; line-height: 1.6; }
+.status { text-align: center; padding: 60px; color: #888; }

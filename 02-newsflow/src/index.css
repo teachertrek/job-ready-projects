@@ -1,0 +1,4 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Georgia', serif; background: #f9f6f0; color: #333; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: inherit; }

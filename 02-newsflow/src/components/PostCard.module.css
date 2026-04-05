@@ -1,0 +1,75 @@
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border-left: 4px solid #e74c3c;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.authorRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-family: sans-serif;
+}
+
+.authorLink {
+  font-size: 0.85rem;
+  color: #666;
+  font-family: sans-serif;
+}
+
+.authorLink:hover { color: #e74c3c; }
+
+.title {
+  font-size: 1.15rem;
+  color: #2c3e50;
+  line-height: 1.5;
+  text-transform: capitalize;
+}
+
+.title:hover { color: #e74c3c; }
+
+.body {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.readMore {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.postId {
+  color: #bbb;
+  font-size: 0.8rem;
+}

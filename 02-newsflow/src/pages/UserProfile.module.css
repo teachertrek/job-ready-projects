@@ -1,0 +1,42 @@
+.page { max-width: 800px; margin: 0 auto; padding: 40px 16px; }
+.back { background: none; border: none; color: #e74c3c; font-size: 0.95rem; margin-bottom: 28px; display: block; font-family: sans-serif; }
+
+.profile {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 40px;
+}
+
+.avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: #e74c3c; color: white;
+  font-size: 2rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; font-family: sans-serif;
+}
+
+.info h1 { font-size: 1.5rem; color: #2c3e50; margin-bottom: 4px; }
+.info p { color: #666; font-size: 0.9rem; margin-bottom: 4px; font-family: sans-serif; }
+
+.postsHeading { font-size: 1.3rem; color: #2c3e50; margin-bottom: 20px; }
+
+.posts { display: flex; flex-direction: column; gap: 12px; }
+
+.postCard {
+  background: white;
+  padding: 20px 24px;
+  border-radius: 8px;
+  border-left: 4px solid #e74c3c;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s;
+}
+
+.postCard:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.postCard h3 { color: #2c3e50; font-size: 1rem; margin-bottom: 6px; text-transform: capitalize; }
+.postCard p { color: #888; font-size: 0.85rem; font-family: sans-serif; }
+.status { text-align: center; padding: 60px; color: #888; }

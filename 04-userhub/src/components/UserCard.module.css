@@ -1,0 +1,49 @@
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(79,70,229,0.15);
+}
+
+.avatar {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 8px;
+}
+
+.name { font-size: 1rem; font-weight: 700; color: #1e1b4b; }
+.username { font-size: 0.82rem; color: #4f46e5; }
+.email { font-size: 0.8rem; color: #888; }
+.company { font-size: 0.82rem; color: #555; font-weight: 600; margin-top: 2px; }
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.tags span {
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+}

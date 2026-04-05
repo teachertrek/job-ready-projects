@@ -1,0 +1,133 @@
+.page {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 16px 40px;
+}
+
+.page h1 { font-size: 1.8rem; margin-bottom: 24px; color: #1a1a2e; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+}
+
+.items { display: flex; flex-direction: column; gap: 16px; }
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.img { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; }
+
+.details { flex: 1; }
+
+.name { font-weight: 600; color: #1a1a2e; margin-bottom: 4px; }
+
+.price { font-size: 0.85rem; color: #888; }
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controls button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.controls button:hover { background: #f0f0f0; }
+
+.subtotal { font-weight: 700; min-width: 60px; text-align: right; }
+
+.remove {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 1rem;
+  padding: 4px;
+}
+
+.remove:hover { color: #e94560; }
+
+.summary {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  height: fit-content;
+}
+
+.summary h2 { font-size: 1.2rem; margin-bottom: 20px; color: #1a1a2e; }
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.total { font-weight: 700; font-size: 1.1rem; color: #1a1a2e; border-bottom: none; }
+
+.checkout {
+  width: 100%;
+  background: #e94560;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: background 0.2s;
+}
+
+.checkout:hover { background: #c73652; }
+
+.clear {
+  width: 100%;
+  background: none;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #888;
+}
+
+.clear:hover { border-color: #e94560; color: #e94560; }
+
+.empty {
+  text-align: center;
+  padding: 100px 16px;
+}
+
+.empty h2 { font-size: 1.5rem; color: #555; margin-bottom: 20px; }
+
+.shopBtn {
+  background: #e94560;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+@media (max-width: 700px) {
+  .layout { grid-template-columns: 1fr; }
+}

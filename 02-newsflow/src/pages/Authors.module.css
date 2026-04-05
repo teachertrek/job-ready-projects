@@ -1,0 +1,35 @@
+.page { max-width: 1000px; margin: 0 auto; padding: 40px 16px; }
+.page h1 { font-size: 2rem; color: #2c3e50; margin-bottom: 32px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+
+.avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: #e74c3c;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  font-family: sans-serif;
+}
+
+.card h3 { font-size: 1rem; color: #2c3e50; font-family: sans-serif; }
+.card p { font-size: 0.8rem; color: #888; font-family: sans-serif; }
+.company { color: #3498db !important; }
+.posts { font-size: 0.8rem; color: #e74c3c; font-family: sans-serif; font-weight: 600; margin-top: 4px; }
+.status { text-align: center; padding: 60px; color: #888; }

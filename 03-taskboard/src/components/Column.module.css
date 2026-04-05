@@ -1,0 +1,38 @@
+.column {
+  background: #f0f2f5;
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 280px;
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-top: 3px solid;
+  border-bottom: 1px solid #e0e0e0;
+  padding-top: 12px;
+}
+
+.header h3 { font-size: 0.95rem; font-weight: 700; letter-spacing: 0.5px; }
+
+.count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.cards { display: flex; flex-direction: column; gap: 10px; }
+
+.empty {
+  text-align: center;
+  padding: 32px 16px;
+  color: #bbb;
+  font-size: 0.85rem;
+  border: 2px dashed #e0e0e0;
+  border-radius: 8px;
+}
